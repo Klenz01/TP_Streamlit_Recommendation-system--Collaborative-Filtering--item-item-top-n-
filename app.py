@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import recommender
 
+st.title("My book recommendation app")
+
 st.set_page_config(
     page_title='Système de recommandation de livres',
     layout='wide'
